@@ -1,0 +1,89 @@
+.pp-feature-gallery {
+  margin-top: 20px;
+}
+
+.pp-main-image img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.pp-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.pp-thumb {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.pp-thumb.active,
+.pp-thumb:hover {
+  opacity: 1;
+  transform: scale(1.03);
+}
+
+.pp-controls {
+  margin-top: 10px;
+}
+/* Thumbnail Wrapper */
+.pp-thumb-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* Remove Button (Top Right X) */
+.pp-remove-thumb {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  background: rgba(0,0,0,0.75);
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  width: 18px;
+  height: 18px;
+  line-height: 18px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+  transition: 0.2s ease;
+}
+
+.pp-remove-thumb:hover {
+  background: #e74c3c;
+}
+/* Wrapper for thumbnail */
+.pp-thumb-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* Remove (X) button */
+.pp-remove-thumb {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  background: rgba(0,0,0,0.8);
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  width: 18px;
+  height: 18px;
+  line-height: 18px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.pp-remove-thumb:hover {
+  background: #e74c3c;
+}
